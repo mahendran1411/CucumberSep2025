@@ -1,0 +1,350 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 8351954800,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Should Launch The Chrome Browser and Load The UrL",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Launch_The_Chrome_Browser_and_Load_The_UrL()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-08-31T19:51:04.847Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1311400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder2()"
+            }
+          },
+          {
+            "result": {
+              "duration": 126500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder1()"
+            }
+          },
+          {
+            "result": {
+              "duration": 148000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.ExecutedChrome()"
+            }
+          }
+        ],
+        "line": 8,
+        "name": "To Check With Search The Particular Product in Amazon",
+        "description": "",
+        "id": "to-chech-the-search-functionality;to-check-with-search-the-particular-product-in-amazon",
+        "after": [
+          {
+            "result": {
+              "duration": 317388700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.CloseBrowser(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 146500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder3()"
+            }
+          },
+          {
+            "result": {
+              "duration": 175700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder4()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 7827625900,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User Should Launch The Chrome Browser and Load The UrL",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Launch_The_Chrome_Browser_and_Load_The_UrL()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 756012700,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "User Should Input The Product Name in Search textboX",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Input_The_Product_Name_in_Search_textboX()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4195053400,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "User Should Click The Search Icon buttoN",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Click_The_Search_Icon_buttoN()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 835433700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User Should Print The Title of PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Print_The_Title_of_PagE()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 145469200,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User Should Print The Current URL of My PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Print_The_Current_URL_of_My_PagE()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 94826700,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User Should Navigate To Incorrect Credential PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Navigate_To_Incorrect_Credential_PagE()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LedTv"
+          },
+          {
+            "name": "@Sony"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 7749411200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User Should Launch The Chrome Browser and Load The UrL",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Launch_The_Chrome_Browser_and_Load_The_UrL()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-08-31T19:51:27.442Z",
+        "before": [
+          {
+            "result": {
+              "duration": 146500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder2()"
+            }
+          },
+          {
+            "result": {
+              "duration": 94700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder1()"
+            }
+          },
+          {
+            "result": {
+              "duration": 221100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.ExecutedChrome()"
+            }
+          }
+        ],
+        "line": 18,
+        "name": "To Check With Search The Empty Option in Amazon",
+        "description": "",
+        "id": "to-chech-the-search-functionality;to-check-with-search-the-empty-option-in-amazon",
+        "after": [
+          {
+            "result": {
+              "duration": 991798800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.CloseBrowser(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 76300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder3()"
+            }
+          },
+          {
+            "result": {
+              "duration": 53700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.Beforeorder4()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 40862600,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "User Should The Implement in ImplicitlyWait The Page",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_The_Implement_in_ImplicitlyWait_The_Page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 6743454600,
+              "status": "passed"
+            },
+            "line": 23,
+            "name": "User Should Click The Search ICon buttoN",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Click_The_Search_ICon_buttoN()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 262133900,
+              "status": "passed"
+            },
+            "line": 24,
+            "name": "User Should Print The Title of PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Print_The_Title_of_PagE()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 170707100,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User Should Print The Current URL of My PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Print_The_Current_URL_of_My_PagE()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 414279400,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "User Should Navigate To INcorrect Credential PagE",
+            "match": {
+              "location": "SearchFuctionalityAmazonBackground.user_Should_Navigate_To_INcorrect_Credential_PagE()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LedTv"
+          },
+          {
+            "name": "@Tcl"
+          }
+        ]
+      }
+    ],
+    "name": "To Chech The Search Functionality",
+    "description": "",
+    "id": "to-chech-the-search-functionality",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Feature%20Files/Search%20Functionality%20Amazon%20Background.feature",
+    "tags": [
+      {
+        "name": "@LedTv",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="2" time="38.965252">
+<testcase classname="To Chech The Search Functionality" name="To Check With Search The Particular Product in Amazon" time="22.581325">
+<system-out><![CDATA[Given User Should Launch The Chrome Browser and Load The UrL................passed
+Given User Should Launch The Chrome Browser and Load The UrL................passed
+When User Should Input The Product Name in Search textboX...................passed
+And User Should Click The Search Icon buttoN................................passed
+And User Should Print The Title of PagE.....................................passed
+And User Should Print The Current URL of My PagE............................passed
+Then User Should Navigate To Incorrect Credential PagE......................passed
+]]></system-out>
+</testcase>
+<testcase classname="To Chech The Search Functionality" name="To Check With Search The Empty Option in Amazon" time="16.383927">
+<system-out><![CDATA[Given User Should Launch The Chrome Browser and Load The UrL................passed
+Given User Should The Implement in ImplicitlyWait The Page..................passed
+When User Should Click The Search ICon buttoN...............................passed
+And User Should Print The Title of PagE.....................................passed
+And User Should Print The Current URL of My PagE............................passed
+Then User Should Navigate To INcorrect Credential PagE......................passed
+]]></system-out>
+</testcase>
+</testsuite>
